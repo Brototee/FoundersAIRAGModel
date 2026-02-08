@@ -1,0 +1,181 @@
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #040a16;
+  color: #f4f6ff;
+  font-family: "Cabin", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 2.5rem clamp(1rem, 4vw, 4rem) 3rem;
+  background: radial-gradient(circle at top, #12234b 0%, #050b18 55%, #040a16 100%);
+}
+
+header {
+  max-width: 900px;
+}
+
+.eyebrow {
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  color: #7ba4ff;
+  margin-bottom: 0.5rem;
+}
+
+header h1 {
+  margin: 0 0 0.6rem;
+  font-size: clamp(2.2rem, 4vw, 3.4rem);
+}
+
+.lede {
+  margin: 0;
+  color: #b8c6ec;
+  max-width: 720px;
+}
+
+main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: clamp(1.5rem, 4vw, 3rem);
+}
+
+.panel {
+  background: rgba(10, 15, 28, 0.8);
+  border: 1px solid rgba(123, 164, 255, 0.15);
+  border-radius: 1.25rem;
+  padding: 1.5rem;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(12px);
+}
+
+.panel label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+textarea {
+  width: 100%;
+  min-height: 280px;
+  border-radius: 1rem;
+  border: 1px solid rgba(123, 164, 255, 0.2);
+  background: rgba(4, 9, 20, 0.9);
+  color: #f6f8ff;
+  padding: 1.25rem;
+  font-size: 1rem;
+  resize: vertical;
+  line-height: 1.6;
+}
+
+textarea:focus {
+  outline: 2px solid #7ba4ff;
+  outline-offset: 2px;
+}
+
+.quick-prompts {
+  margin-top: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  color: #9fb6ff;
+  font-size: 0.9rem;
+}
+
+.prompt-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.prompt-chips button {
+  border-radius: 999px;
+  padding: 0.4rem 0.9rem;
+  font-size: 0.85rem;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(146, 176, 255, 0.3);
+  color: #cdd8ff;
+}
+
+.prompt-chips button:hover:not(:disabled) {
+  background: rgba(124, 244, 255, 0.15);
+}
+
+.actions {
+  margin-top: 1rem;
+  display: flex;
+  gap: 0.75rem;
+}
+
+button {
+  border: none;
+  border-radius: 999px;
+  padding: 0.85rem 1.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 150ms ease, box-shadow 150ms ease, opacity 150ms ease;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+button:not(.ghost) {
+  background: linear-gradient(120deg, #5b8dff, #7cf4ff);
+  color: #050a16;
+  box-shadow: 0 8px 25px rgba(91, 141, 255, 0.35);
+}
+
+button:not(.ghost):hover:not(:disabled) {
+  transform: translateY(-2px);
+}
+
+.ghost {
+  background: transparent;
+  color: #9bb6ff;
+  border: 1px solid rgba(155, 182, 255, 0.4);
+}
+
+.status-bar {
+  margin-top: 0.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  font-size: 0.95rem;
+  color: #9fb3ff;
+}
+
+.status-bar .error {
+  color: #ff8f83;
+}
+
+.context {
+  margin-top: 1.25rem;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 0.75rem;
+  padding: 1rem;
+}
+
+.context ul {
+  margin: 0.4rem 0 0;
+  padding-left: 1.2rem;
+  color: #c9d6ff;
+}
+
+.context li + li {
+  margin-top: 0.35rem;
+}
